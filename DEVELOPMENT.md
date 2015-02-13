@@ -9,6 +9,5 @@ Another benefit of intranet applications is the possibility of rapid update of i
 
 As intranet applications are still web applications, PHP is heavily utilized. PHP provides server-side programming of application's pages and is the primary instrument involved in forming and executing SQL queries. Client-side scripting is written in JavaScript. In conclusion, no specialized environment is required for creating pages, aside from a text editor.
 
-**Current stage of development:** initial development
-**Main developer:**
-Ilya Kozin (e-mail: kozin_ilya1994@mail.ru)
+* **Current stage of development:** initial development
+* **Main developer:** Ilya Kozin (e-mail: kozin_ilya1994@mail.ru)
