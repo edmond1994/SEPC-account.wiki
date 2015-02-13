@@ -6,3 +6,4 @@ Important contents:
 
 * [Goals and general info](https://github.com/edmond1994/SEPC-account/wiki/SEPC-WASTE-ACCOUNTING)
 * [Development](https://github.com/edmond1994/SEPC-account/wiki/DEVELOPMENT)
+* [Installation](https://github.com/edmond1994/SEPC-account/wiki/INSTALLATION)
